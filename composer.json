@@ -1,0 +1,34 @@
+{
+    "name": "vicistack/hosted-vs-self-hosted-predictive-dialer-2026",
+    "description": "Hosted vs Self-Hosted Predictive Dialer in 2026: The Real Cost Breakdown at Every Scale",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "hosted",
+        "self",
+        "hosted",
+        "predictive",
+        "dialer",
+        "2026"
+    ],
+    "homepage": "https://vicistack.com/blog/hosted-vs-self-hosted-predictive-dialer-2026/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\HostedVsSelfHostedPredictiveDialer2026\\": "src/"
+        }
+    }
+}
